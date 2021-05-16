@@ -19,8 +19,8 @@
 
 ### **Components and subcomponents needed for the project**
 
-|SI.No|Components or Parts used|Mechanism/working Principle|Links|
-|-----|Electronics|mechanical|
+
+
 
 
 
