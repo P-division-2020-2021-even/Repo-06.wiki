@@ -18,7 +18,16 @@
 * They consume more power.
 
 ### **Components and subcomponents needed for the project**
-
+   
+|SI.No|Components or Parts used|Mechanism/Working Principle|Links|
+|-----|------------------------|---------------------------|-----|
+|     |Electrical and Mechanical|                          |     |
+|1|Arduino Board| | |
+|2|IR Sensor| | |
+|3|Toggle Switch| | |
+|4|Stepper Motor| | |
+|5|DC Motor| | |
+|6|Motor Speed controller| | |
 
 
 
