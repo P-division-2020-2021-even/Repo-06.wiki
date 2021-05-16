@@ -22,12 +22,12 @@
 |SI.No|Components or Parts used|Mechanism/Working Principle|Links|
 |-----|------------------------|---------------------------|-----|
 |     |Electrical and Mechanical|                          |     |
-|1|Arduino Board| | |
-|2|IR Sensor| | |
-|3|Toggle Switch| | |
-|4|Stepper Motor| | |
-|5|DC Motor| | |
-|6|Motor Speed controller| | |
+|1|Arduino Board|It is a micro-controller that can be programmed to perform a particular task|https://www.arduino.cc/|
+|2|IR Sensor|The IR sensor can detect motion as well as measure the heat of an object|https://robu.in/ir-sensor-working/|
+|3|Toggle Switch|The toggle switch is a type of electrical switch that is identified by the presence of handle or lever that makes it possible to control the flow of electric current/signal from a power supply to a device or within a device|https://www.zseries.in/electronics%20lab/switches/toggle/#.YKF23Lczbcc|
+|4|Stepper Motor|Stepper motors are DC motors that move in discrete steps. They have multiple coils that are organized in groups called "phases". By energizing each phase in sequence, the motor will rotate, one step at a time. With a computer controlled stepping you can achieve very precise positioning and speed control|https://learn.adafruit.com/all-about-stepper-motors|
+|5|DC Motor|A DC motor is an electrical machine which converts electrical energy into mechanical energy. The basic working principle of the DC motor is that whenever a current carrying conductor places in the magnetic field, it experiences a mechanical force|https://robu.in/working-principle-of-dc-motor/ |
+
 
 
 
