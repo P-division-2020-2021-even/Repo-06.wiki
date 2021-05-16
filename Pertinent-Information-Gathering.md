@@ -17,6 +17,11 @@
 * They are very expensive, small scale industries cannot afford them.
 * They consume more power.
 
+### **Components and subcomponents needed for the project**
+
+|SI.No|Components or Parts used|Mechanism/working Principle|Links|
+|-----|Electronics|mechanical|
+
 
 
 
