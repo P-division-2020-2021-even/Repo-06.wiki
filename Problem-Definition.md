@@ -24,7 +24,6 @@
 |2|The machine should be semiautomatic.|
 |3|The machine should be portable.|
 |4|The machine should be compact, lightweight, user friendly, durable with low maintenance cost and all parts must be detachable so that it is easy to clean.|
-### Problem Definition: (1.1)
 
 ## Functions:
 |Sl.No|Functions|
@@ -33,7 +32,6 @@
 |2|The machine should function 3 hours continuously.|
 |3|The machine should give a alert message after winding the material.|
 |4|The machine should stop winding if any error is identified in the winding process. The machine should indicate how many materials have been winded in a day.|
-### Problem Definition: (1.2)
 
 ## Constraints:
 |Sl.No|Constraints|
@@ -42,4 +40,5 @@
 |2|The machine should weigh less than 4 kgs.|
 |3|The machine should wind one material at a time.|
 |4|The cost of the machine should be within Rs.5000.|
-### Problem Definition: (1.3)
+
+# PROBLEM DEFINITION:
