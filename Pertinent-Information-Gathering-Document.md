@@ -37,11 +37,11 @@ Winders are used heavily in textile manufacturing, especially in preparation to 
    
 |Sl.No|Components or Parts used|Working Principle|Links|
 |-----|------------------------|---------------------------|-----|
-|1|Arduino board|It is a micro-controller that can be programmed to perform a particular task|[Click here](https://www.arduino.cc/)|
-|2|IR sensor|The IR sensor can detect motion as well as measure the heat of an object|[Click here](https://robu.in/ir-sensor-working/)|
-|3|Toggle switch|The toggle switch is a type of electrical switch that is identified by the presence of handle or lever that makes it possible to control the flow of electric current/signal from a power supply to a device or within a device|[Click here](https://www.zseries.in/electronics%20lab/switches/toggle/#.YKF23Lczbcc/)|
-|4|Stepper motor|Stepper motors are DC motors that move in discrete steps. They have multiple coils that are organized in groups called "phases". By energizing each phase in sequence, the motor will rotate, one step at a time. With a computer controlled stepping you can achieve very precise positioning and speed control|[Click here](https://learn.adafruit.com/all-about-stepper-motors/)|
-|5|DC motor|A DC motor is an electrical machine which converts electrical energy into mechanical energy. The basic working principle of the DC motor is that whenever a current carrying conductor places in the magnetic field, it experiences a mechanical force|[Click here](https://robu.in/working-principle-of-dc-motor/)|
+|1|Arduino board|It is a micro-controller that can be programmed to perform a particular task.|[Click here](https://www.arduino.cc/)|
+|2|IR sensor|The IR sensor can detect motion as well as measure the heat of an object.|[Click here](https://robu.in/ir-sensor-working/)|
+|3|Toggle switch|The toggle switch is a type of electrical switch that is identified by the presence of handle or lever that makes it possible to control the flow of electric current/signal from a power supply to a device or within a device.|[Click here](https://www.zseries.in/electronics%20lab/switches/toggle/#.YKF23Lczbcc/)|
+|4|Stepper motor|Stepper motors are DC motors that move in discrete steps. They have multiple coils that are organized in groups called "phases". By energizing each phase in sequence, the motor will rotate, one step at a time. With a computer controlled stepping you can achieve very precise positioning and speed control.|[Click here](https://learn.adafruit.com/all-about-stepper-motors/)|
+|5|DC motor|A DC motor is an electrical machine which converts electrical energy into mechanical energy. The basic working principle of the DC motor is that whenever a current carrying conductor places in the magnetic field, it experiences a mechanical force.|[Click here](https://robu.in/working-principle-of-dc-motor/)|
 
 ### Estimation of cost:
 |Sl.No|Components or Parts used|Cost|
