@@ -14,7 +14,7 @@
 |8|How do you get to know that the machine has winded the material?|The machine should give an alert message after winding the material.|Function|
 |9|How many materials should the machine wind simultaneously?|The machine should wind one material at a time.|Constraint|
 |10|How should the machine be?|The machine should be compact, lightweight, user friendly, durable with low maintenance cost and all parts must be detachable so that it is easy to clean.|Objective|
-|11|What other features do you desire in the machine?|The machine should stop winding if any error is identified in the winding process. The machine should indicate how many materials have been winded in a day.|Function|
+|11|What other features do you desire in the machine?|The machine should have an ON/OFF switch. It should stop winding if any error is identified in the winding process. It should have an LCD display and it should indicate how many materials have been winded in a day.|Function|
 |12|How much can you pay for the machine?|The cost of the machine should be within Rs.5000.|Constraint|
 
 ## Objectives:
@@ -31,7 +31,7 @@
 |1|The machine should wind string, twine, cord, thread, yarn, rope, wire, ribbon and tape.|
 |2|The machine should function 3 hours continuously.|
 |3|The machine should give a alert message after winding the material.|
-|4|The machine should stop winding if any error is identified in the winding process. The machine should indicate how many materials have been winded in a day.|
+|4|The machine should have an ON/OFF switch. It should stop winding if any error is identified in the winding process. It should have an LCD display and it should indicate how many materials have been winded in a day.|
 
 ## Constraints:
 |Sl.No|Constraints|
