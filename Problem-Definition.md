@@ -42,3 +42,4 @@
 |4|The cost of the machine should be within Rs.5000.|
 
 # PROBLEM DEFINITION:
+**Design a semi-automatic winding machine,which can wind coil/thread/yarn etc.It should be portable and user friendly.The machine should weigh less than 4kgs.The budget should not exceed Rs.5000.The machine should work 3 hours continuously.The machine should alert/indicate the user after winding the material and the machine should stop winding if any error is identified in the winding process.It should display the total number of materials winded in one day.**
